@@ -1,0 +1,137 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #20242E;
+  color: #EDE6D6;
+  line-height: 1.6;
+}
+
+header {
+  background-color: #252A36;
+  text-align: center;
+  padding: 40px 20px;
+  border-bottom: 4px solid #71808D;
+}
+
+.logo {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 16px;
+  margin-bottom: 20px;
+  border: 3px solid #71808D;
+}
+
+header h1 {
+  color: #EDE6D6;
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+header p {
+  color: #B9C4CC;
+}
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+section {
+  background-color: #2E3D4A;
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+h2 {
+  color: #EDE6D6;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #71808D;
+  padding-bottom: 8px;
+}
+
+h3 {
+  color: #EDE6D6;
+  margin-bottom: 8px;
+}
+
+article {
+  border-left: 4px solid #71808D;
+  padding-left: 15px;
+  margin-bottom: 20px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+article:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.4);
+}
+
+ul {
+  padding-left: 20px;
+}
+
+a {
+  color: #9FB6C3;
+  font-weight: bold;
+}
+
+a:hover {
+  color: #EDE6D6;
+}
+
+footer {
+  background-color: #252A36;
+  color: #B9C4CC;
+  text-align: center;
+  padding: 20px;
+  border-top: 4px solid #71808D;
+}
+
+/* Animação ao rolar a página */
+.revelar {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s, transform 0.8s;
+}
+
+.revelar.visivel {
+  opacity: 1;
+  transform: translateY(0);
+}
+.tecnologias {
+  list-style: none;
+  padding-left: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.tecnologias li {
+  background-color: #252A36;
+  border: 2px solid #71808D;
+  border-radius: 10px;
+  padding: 10px 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+  transition: transform 0.3s;
+}
+
+.tecnologias li:hover {
+  transform: translateY(-4px);
+}
+
+.tecnologias img {
+  width: 32px;
+  height: 32px;
+}
