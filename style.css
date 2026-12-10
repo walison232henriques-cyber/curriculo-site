@@ -135,3 +135,33 @@ footer {
   width: 32px;
   height: 32px;
 }
+/* Botões com links - Projetos em diante */
+#projetos a,
+#servicos a,
+#contato a {
+  display: inline-block;
+  background-color: #EDE6D6;
+  color: #20242E;
+  text-decoration: none;
+  padding: 12px 24px;
+  border-radius: 999px;
+  margin-top: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.35), 0 1px 3px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s, box-shadow 0.2s, background-color 0.2s;
+}
+
+#projetos a:hover,
+#servicos a:hover,
+#contato a:hover {
+  background-color: #FFFFFF;
+  color: #20242E;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4), 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+#projetos a:active,
+#servicos a:active,
+#contato a:active {
+  transform: scale(0.96);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+}
